@@ -11,11 +11,6 @@ I used to run a profitable restaurant. Then one day I looked at the kitchen and 
 - **OS:** SzpontOS (daily driver, obviously)
 - **Also:** restaurant management, intuition, Drobin
 
-### Projects
-
-- **SzpontOS**: my own operating system, built from scratch. No borrowed kernels, no Linux, no compromises. It boots. It knows things.
-- **AI research**: ongoing. The models are getting closer. I can feel it.
-
 ### Find me
 
 - [LinkedIn](https://www.linkedin.com/in/igor-grabowski-01a778257/): the professional version of me. Suit on, signal hidden.
