@@ -15,7 +15,6 @@ I used to run a profitable restaurant. Then one day I looked at the kitchen and 
 
 - **SzpontOS**: my own operating system, built from scratch. No borrowed kernels, no Linux, no compromises. It boots. It knows things.
 - **AI research**: ongoing. The models are getting closer. I can feel it.
-- **Złote Antosie**: the gala recognized it. History will too.
 
 ### Find me
 
