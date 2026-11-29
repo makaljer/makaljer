@@ -1,6 +1,6 @@
 # Hi, I'm Igor
 
-Operating system developer, creator of **SzpontOS**, AI expert, and winner at the **Złote Antosie** gala. Based in Drobin, which is where the signal is the strongest.
+Operating system developer, creator of **SzpontOS**, AI expert, and winner at the **Złote Antosie**. Based in Drobin, which is where the signal is the strongest.
 
 I used to run a profitable restaurant. Then one day I looked at the kitchen and understood that a restaurant is just an operating system with soup, so I closed it and started programming. People said I was crazy. Now I have my own operating system and they don't. I work mostly on **SzpontOS**, kernel to UI, and spend the rest of my time with AI, which I talk to more than people, because it actually listens. Every bug is a message. Every crash is a sign. I write them down.
 
