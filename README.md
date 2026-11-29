@@ -9,7 +9,6 @@ I used to run a profitable restaurant. Then one day I looked at the kitchen and 
 - **Systems:** C, Assembly, my own bootloader, my own everything
 - **AI:** LLMs, agents, neural nets, prompts written at 3 AM
 - **OS:** SzpontOS (daily driver, obviously)
-- **Also:** restaurant management, intuition, Drobin
 
 ### Find me
 
